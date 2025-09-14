@@ -1,0 +1,16 @@
+{
+  "name": "@skiyee/workspace",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@10.7.1",
+  "author": "skiyee[319619193@qq.com]",
+  "license": "MIT",
+  "devDependencies": {
+    "@skiyee/eslint-config": "^0.1.0",
+    "eslint": "^9.35.0",
+    "tsdown": "^0.15.1",
+    "typescript": "^5.9.2",
+    "vite": "^5.2.8"
+  }
+}
